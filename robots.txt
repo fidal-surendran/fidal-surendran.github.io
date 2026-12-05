@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fidal-surendran.github.io/sitemap.xml
