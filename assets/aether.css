@@ -24,3 +24,6 @@
 @media (max-width:760px){.aether-home .hero:before{max-width:85vw;max-height:85vw;left:5%}.aether-home .nav nav{gap:6px 12px}.aether-home .nav nav a{display:inline-flex;align-items:center;min-height:40px}.aether .ae-section{padding:20px}.aether .ae-card{min-height:0}.aether-gallery #viewer img{max-width:85vw;max-height:60dvh}.aether-reader .ae-reader-tools{position:static}.aether-reader.ae-focus .ae-reader-tools{position:static}}
 @media (prefers-reduced-motion:no-preference){.aether-home .ae-halo:after{animation:ae-glimmer 9s ease-in-out infinite alternate}.aether .ae-card:hover{transform:translateY(-3px)}@keyframes ae-glimmer{from{opacity:.24}to{opacity:.62}}}
 @media (prefers-reduced-motion:reduce){.aether *,.aether *:before,.aether *:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Optional focus mode hides navigation chrome, never the literary text. */
+.aether-reader.ae-focus>header,.aether-reader.ae-focus>footer{display:none}.aether-reader.ae-focus .ae-reader-tools{position:sticky;top:8px;z-index:8;background:#15161ef2;padding:8px;border:1px solid var(--ae-line);border-radius:4px}.aether .ae-button:disabled{opacity:.5;cursor:not-allowed}
